@@ -1,138 +1,89 @@
-<h1 align="center">Hi 👋, I'm Joshua Daniel David</h1>
-<h3 align="center">AI Automation Business Analyst | Full-Stack Web & App Developer | NLP Enthusiast</h3>
+<a href="https://joshua-d-david.vercel.app"><img src="assets/header.png" alt="Joshua Daniel David. I build websites, phone apps and AI tools for businesses." width="100%"></a>
 
----
+I'm a full-stack web and app developer in Baguio City, Philippines. I work as an Associate Software Engineer at CRM Online Australia, and I also build websites, phone apps and AI tools for clients.
 
-## 🧑‍💻 About Me
-🎓 **Magna Cum Laude** — BS Computer Science, Saint Louis University  
-💼 **AI Automation Project Manager / Business Analyst** at Pop AI Technologies  
-💻 Full-stack developer specializing in **scalable web and mobile applications**  
-☁️ Experienced in **React, React Native, Laravel, Express, Supabase, Firebase**  
-🤖 Background in **AI, NLP, and automation systems**  
-📍 Based in **Baguio City, Philippines**
+**[See my portfolio](https://joshua-d-david.vercel.app)** &nbsp;·&nbsp; [For employers](https://joshua-d-david.vercel.app/?for=employers) &nbsp;·&nbsp; [LinkedIn](https://www.linkedin.com/in/josh-daniel-david) &nbsp;·&nbsp; [Email](mailto:joshdan.david@gmail.com)
 
-🔗 Portfolio:  
-https://joshua-daniel-david.vercel.app
+## Experience
 
----
+- **Associate Software Engineer**, CRM Online Australia (April 2026 to present)<br>
+  New features and fixes for a Laravel and PostgreSQL CRM, its Flutter phone app, and search with Elasticsearch.
+- **Full Stack Software Engineer, freelance**, Veteran Nexus, US client (November to December 2026)<br>
+  Built and deployed an AI case management app, from the interface to AWS.
+- **AI Automation Business Analyst**, Pop AI Technologies (October 2025 to March 2026)<br>
+  Mapped business processes, prototyped automations with n8n and Python, and led the dev team on AI improvements.
 
-## 🚀 Featured Projects
+## AI projects
 
-### 🌍 D'Xplorer Travel & Tours Web & Mobile App
-**React · React Native · Supabase · Tailwind · TypeScript**
+### Veteran Nexus
 
-- Cross-platform travel booking platform
-- Real-time bookings and updates
-- **Supabase PostgreSQL** with RPC, Edge Functions, and Webhooks
-- **Xendit payment integration**
-- Admin dashboard for managing users, bookings, and content
+`Next.js` `NestJS` `TypeScript` `PostgreSQL` `OpenAI API` `Docker` `AWS`
 
----
+Turns questionnaire answers and uploaded records into draft statements that cite their sources, so staff can check every fact.
 
-### 🏦 Loan Management System
-**React · React Native · PostgreSQL (Supabase)**
+- Real-time AI streaming, PDF data extraction with Social Security numbers hidden, and Word export
+- Role-based access with two-step and Google sign-in, plus an audit log
+- Runs on AWS (EC2, RDS, S3, SES), released through GitHub Actions and CodePipeline
 
-- Tracks loans, debtors, payments, and balances
-- Mobile collector app for **real-time payment recording**
-- Automated loan calculations and reporting dashboards
-- Real-time database updates using Supabase
+### SDG Assessment Tool
 
----
+`Python` `Flask` `RoBERTa` `NLP` `Google Cloud`
 
-### ⚖️ Blue Phoenix Reviewer
-**React Native · Supabase · TypeScript**
+Reads a university's report and shows which of the 17 UN Sustainable Development Goals it supports, using a language model trained on documents from Philippine universities.
 
-- Cross-platform **Bar Exam preparation app**
-- Practice questions and structured reviewers
-- Web CMS built with React for managing content
-- Real-time updates using Supabase
+## Websites and apps
 
----
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://www.dxtravels.online"><img src="assets/dxplorer.jpg" alt="D'Xplorer home page with a tour of Korea"></a>
+      <h3><a href="https://www.dxtravels.online">D'Xplorer Travel &amp; Tours</a></h3>
+      <p>Travellers browse, book and pay for tours on the website or the phone app. Staff run it all from one admin panel.</p>
+      <p><sub>React, React Native, TypeScript, Supabase, Xendit payments</sub></p>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://astoriaprime.ca"><img src="assets/astoria-prime.jpg" alt="Astoria Prime product listing with filters"></a>
+      <h3><a href="https://astoriaprime.ca">Astoria Prime</a></h3>
+      <p>An online marketplace where people buy at a fixed price or bid live, with separate screens for sellers, buyers and staff.</p>
+      <p><sub>React, TypeScript, Supabase, Tailwind CSS</sub></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <img src="assets/loan-management.jpg" alt="Loan dashboard with totals and a status chart">
+      <h3>Loan Management System</h3>
+      <p>Tracks loans, payments and balances, and does the calculations. Collectors record payments on their phones and the office sees them straight away.</p>
+      <p><sub>React, React Native, TypeScript, Supabase</sub></p>
+    </td>
+    <td width="50%" valign="top">
+      <img src="assets/blue-phoenix.jpg" alt="Blue Phoenix content editor next to a phone preview">
+      <h3>Blue Phoenix</h3>
+      <p>A bar exam reviewer app for Android and iPhone. The team updates the study material themselves in a web editor.</p>
+      <p><sub>React Native, React, TypeScript, Supabase</sub></p>
+    </td>
+  </tr>
+</table>
 
-### 🛒 Astoria Prime Marketplace
-**React · TypeScript · PostgreSQL**
+## Skills
 
-- Auction and marketplace web platform
-- Secure authentication and **role-based access control**
-- Dynamic dashboards and real-time bidding interfaces
-- Modular frontend architecture with reusable components
+- **Languages:** TypeScript, JavaScript, Python, PHP, Java, Kotlin, Dart, SQL
+- **Web and mobile:** React, Next.js, React Native, Flutter, Tailwind CSS, Bootstrap, Tauri
+- **Backend:** Node.js, NestJS, Express.js, Laravel, Flask, REST APIs
+- **AI:** OpenAI API, Vercel AI SDK, LLMs, prompt engineering, NLP, RoBERTa, TensorFlow, PyTorch, Keras, Scikit-learn
+- **Data:** PostgreSQL, pgvector, MySQL, Supabase, Firebase, Elasticsearch
+- **Cloud:** AWS, Docker, GitHub Actions, CodePipeline, Nginx, Linux
+- **Tools:** n8n, Playwright, Vitest, Postman, Figma, Jira, Confluence
 
----
+## Education and certifications
 
-### 🤖 Cloud-Based RoBERTa SDG Assessment Tool
-**Python · NLP · RoBERTa**
+- **BS Computer Science, Magna Cum Laude**, Saint Louis University, 2025
+- **Electronic Data Processing Specialist Eligibility**, Civil Service Commission, 2025
+- **12th TOPCIT Philippines**, IITP, 2025
+- **ICT Specialist, Computer Programming**, DICT, 2025
+- **AI: Natural Language Processing Capacity Program**, National University, 2024
 
-- NLP system analyzing institutional documents for **UN SDG compliance**
-- Trained using scraped datasets from Philippine HEIs
-- Uses **RoBERTa transformer model** for semantic classification
-- Built as a web-based document assessment platform
-
----
-
-## 🛠️ Tech Stack
-
-### Languages
-`Java` · `JavaScript` · `TypeScript` · `Python` · `PHP` · `Kotlin`
-
-### Frameworks & Libraries
-`React` · `React Native` · `Express.js` · `Laravel` · `Flask`  
-`Bootstrap` · `Tailwind` · `Tauri`
-
-### AI / Machine Learning
-`TensorFlow` · `PyTorch` · `Scikit-learn` · `Keras`  
-`NLP` · `LLMs` · `RoBERTa`
-
-### Databases
-`PostgreSQL` · `Supabase` · `Firebase` · `MySQL`
-
-### Tools
-`Git` · `Docker` · `Postman` · `Figma` · `VS Code`  
-`n8n` · `Jira` · `Confluence` · `OpenProject`
-
-### Other Technologies
-`REST APIs` · `GitHub Actions` · `RLS Policies`  
-`Firebase Cloud Messaging`  
-`Adobe Creative Suite (Photoshop, Premiere Pro, After Effects)`
-
----
-
-## 📊 GitHub Stats
+## GitHub stats
 
 ![Stats](https://github-readme-stats-sigma-five.vercel.app/api?username=joshdavid0109&show_icons=true&theme=tokyonight)
 
 ![Top Languages](https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=joshdavid0109&layout=compact&theme=tokyonight)
-
-
-
-## 🏆 Certifications
-
-- **AI – Natural Language Processing Capacity Program** — National University (2024)
-- **ICT Specialist – Computer Programming** — DICT (2025)
-- **12th TOPCIT Philippines** — IITP (2025)
-- **Electronic Data Processing Specialist Eligibility** — Civil Service Commission (2025)
-
----
-
-## 🌐 Connect with Me
-
-<p align="center">
-  <a href="mailto:joshdan.david@gmail.com">
-    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white">
-  </a>
-
-  <a href="https://github.com/joshdavid0109">
-    <img src="https://img.shields.io/badge/GitHub-000000?style=for-the-badge&logo=github&logoColor=white">
-  </a>
-
-  <a href="https://www.linkedin.com/in/joshua-daniel-david/">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white">
-  </a>
-
-  <a href="https://joshua-daniel-david.vercel.app">
-    <img src="https://img.shields.io/badge/Portfolio-24292e?style=for-the-badge&logo=vercel&logoColor=white">
-  </a>
-</p>
-
----
-
-✨ *Thanks for visiting my profile — let’s build intelligent systems and scalable applications together!* ✨
