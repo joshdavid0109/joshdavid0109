@@ -15,21 +15,33 @@ I'm a full-stack web and app developer in Baguio City, Philippines. I work as an
 
 ## AI projects
 
-### Veteran Nexus
-
-`Next.js` `NestJS` `TypeScript` `PostgreSQL` `OpenAI API` `Docker` `AWS`
-
-Turns questionnaire answers and uploaded records into draft statements that cite their sources, so staff can check every fact.
-
-- Real-time AI streaming, PDF data extraction with Social Security numbers hidden, and Word export
-- Role-based access with two-step and Google sign-in, plus an audit log
-- Runs on AWS (EC2, RDS, S3, SES), released through GitHub Actions and CodePipeline
-
-### SDG Assessment Tool
-
-`Python` `Flask` `RoBERTa` `NLP` `Google Cloud`
-
-Reads a university's report and shows which of the 17 UN Sustainable Development Goals it supports, using a language model trained on documents from Philippine universities.
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <img src="assets/veteran-nexus.jpg" alt="Veteran Nexus statement review screen, with all text blurred">
+      <h3>Veteran Nexus</h3>
+      <p>Case management for a US client. It turns questionnaire answers and uploaded records into draft statements that cite their sources, so staff can check every fact.</p>
+      <ul>
+        <li>Live AI drafting and Word export</li>
+        <li>Social Security numbers hidden automatically</li>
+        <li>Two-step and Google sign-in, audit log</li>
+        <li>Runs on AWS with automated releases</li>
+      </ul>
+      <p><sub>Next.js, NestJS, TypeScript, PostgreSQL, OpenAI API, Docker, AWS. Sample data, blurred for privacy.</sub></p>
+    </td>
+    <td width="50%" valign="top">
+      <img src="assets/sdg-tool.jpg" alt="SDG Assessment Tool home page">
+      <h3>SDG Assessment Tool</h3>
+      <p>Reads a university's report and shows which of the 17 UN Sustainable Development Goals it supports.</p>
+      <ul>
+        <li>RoBERTa language model trained on documents from Philippine universities</li>
+        <li>Scores each goal and shows the matching words</li>
+        <li>Upload a PDF in the browser to start</li>
+      </ul>
+      <p><sub>Python, Flask, RoBERTa, NLP, Google Cloud</sub></p>
+    </td>
+  </tr>
+</table>
 
 ## Websites and apps
 
